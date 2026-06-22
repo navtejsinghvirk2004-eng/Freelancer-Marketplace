@@ -1,0 +1,36 @@
+# Java
+/target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven
+/.mvn/
+!/.mvn/wrapper/maven-wrapper.jar
+
+# IDEs
+/.idea/
+*.iml
+/.vscode/
+
+# Node
+/node_modules/
+/frontend/node_modules/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+
+# Build tools (should not be committed)
+backend/jdk17/
+backend/maven_home/
+
+# Other
+/*.zip
